@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Menu · Ezeji Local Kitchen &amp; Grills</title>
+<meta name="description" content="Menu and prices for Ezeji Local Kitchen &amp; Grills: yam and ugba, abacha, nkwobi, grills, rice, soups, shawarma, barbecue and palm wine.">
+<meta name="theme-color" content="#120c0a">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120c0a;--card:#1c1411;--text:#f6ecdc;--muted:rgba(246,236,220,.6);--line:rgba(246,236,220,.12);--gold:#d9a441;--red:#9c2a22}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--text);font:400 16px/1.5 'DM Sans',system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);-webkit-font-smoothing:antialiased}
+header{text-align:center;padding:34px 20px 22px;background:radial-gradient(ellipse at 50% 0,rgba(156,42,34,.35),transparent 70%)}
+header img{width:112px;height:112px;border-radius:50%;object-fit:cover;background:#fff;border:3px solid var(--gold)}
+h1{font:700 1.7rem/1.15 'Fraunces',serif;margin:14px 0 4px}
+header p{color:var(--muted);font-size:.95rem}
+.bar{position:sticky;top:0;z-index:10;background:rgba(18,12,10,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:10px 16px}
+.bar input{width:100%;max-width:560px;display:block;margin:0 auto 10px;padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit}
+.bar input:focus{outline:2px solid var(--gold);outline-offset:1px}
+nav{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;max-width:760px;margin:0 auto}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;color:var(--muted);text-decoration:none;font-size:.88rem;padding:6px 14px;border:1px solid var(--line);border-radius:999px}
+nav a:hover,nav a:focus-visible{color:var(--bg);background:var(--gold);border-color:var(--gold)}
+main{max-width:640px;margin:0 auto;padding:10px 20px 40px}
+section{margin-top:28px}
+h2{font:700 1.35rem 'Fraunces',serif;color:var(--gold);padding-bottom:8px;border-bottom:1px solid var(--line)}
+ul{list-style:none;padding:0}
+li{display:flex;align-items:baseline;gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}
+li .n{flex:0 1 auto}
+li .d{flex:1;border-bottom:1px dotted var(--line);transform:translateY(-4px);min-width:12px}
+li .p{font-weight:600;white-space:nowrap}
+li .p.ask{color:var(--muted);font-weight:400}
+.empty{display:none;text-align:center;color:var(--muted);padding:40px 0}
+footer{text-align:center;color:var(--muted);font-size:.82rem;padding:10px 20px 40px}
+footer a{color:var(--gold)}
+
+/* Best-seller tag and short description */
+.tag{font-style:normal;font-size:.68rem;font-weight:600;color:var(--bg);background:var(--gold);padding:2px 8px;border-radius:999px;white-space:nowrap;vertical-align:middle;margin-left:6px}
+.ds{display:block;color:var(--muted);font-size:.8rem;line-height:1.35;margin-top:2px}
+
+/* Background food icons */
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.09;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cg font-size='34'%3E%3Ctext x='18' y='48' transform='rotate(-12 30 40)'%3E🍗%3C/text%3E%3Ctext x='150' y='40' transform='rotate(10 160 30)'%3E🍛%3C/text%3E%3Ctext x='84' y='112' transform='rotate(-8 90 100)'%3E🍽️%3C/text%3E%3Ctext x='200' y='130' transform='rotate(14 210 120)'%3E🍹%3C/text%3E%3Ctext x='14' y='170' transform='rotate(8 20 160)'%3E🍲%3C/text%3E%3Ctext x='120' y='200' transform='rotate(-10 130 190)'%3E🐟%3C/text%3E%3Ctext x='205' y='236' transform='rotate(6 210 226)'%3E🌯%3C/text%3E%3Ctext x='40' y='246' transform='rotate(-6 50 236)'%3E🍺%3C/text%3E%3C/g%3E%3C/svg%3E");
+background-size:260px 260px}
+header,main,.empty,.pay,footer{position:relative;z-index:1}
+
+/* Top logo + account block */
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;max-width:640px;margin:0 auto 6px;text-align:left}
+.top img{grid-column:2;grid-row:1}
+.mini{grid-column:1;grid-row:1;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0}
+.mini .bank{color:var(--muted);font-size:.82rem}
+.mini .acct2{font:700 1.35rem/1.2 'Fraunces',serif;letter-spacing:.06em;color:var(--gold)}
+.mini .name{font-size:.88rem;font-weight:600}
+.mini .trust{color:var(--muted);font-size:.72rem;line-height:1.3;margin-top:2px}
+.mini button{font:inherit;font-size:.82rem;font-weight:600;margin-top:6px;padding:6px 14px;border:0;border-radius:999px;background:var(--gold);color:var(--bg);cursor:pointer}
+@media(max-width:480px){header img{width:88px;height:88px}.mini .acct2{font-size:.95rem;letter-spacing:.02em}.mini .name{font-size:.75rem}.mini .bank{font-size:.72rem}.mini .trust{font-size:.64rem}.mini button{font-size:.72rem;padding:5px 11px}}
+
+/* Payment card */
+.pay{max-width:600px;margin:10px 20px 30px;padding:22px 20px;border:1px solid var(--gold);border-radius:16px;background:var(--card);text-align:center}
+@media(min-width:680px){.pay{margin-left:auto;margin-right:auto}}
+.pay h3{font:700 1.2rem 'Fraunces',serif;color:var(--gold);margin-bottom:6px}
+.pay .bank{color:var(--muted);font-size:.9rem}
+.pay .acct{font:700 2rem/1.2 'Fraunces',serif;letter-spacing:.08em;margin:10px 0 4px}
+.pay .name{font-weight:600;margin-bottom:6px}
+.pay .trust{color:var(--muted);font-size:.8rem;margin-bottom:14px}
+.pay button{font:inherit;font-weight:600;padding:10px 22px;border:0;border-radius:999px;background:var(--gold);color:var(--bg);cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <img src="logo.jpeg" alt="Ezeji Local Kitchen &amp; Grills logo" width="112" height="112">
+    <div class="mini">
+      <span class="bank">Moniepoint</span>
+      <strong class="acct2">5923000307</strong>
+      <span class="name">Val Link Technology Native Food</span>
+      <span class="trust">Ezeji's official account. This name shows when you transfer.</span>
+      <button type="button" class="copy" data-label="Copy">Copy</button>
+    </div>
+  </div>
+  <h1>Ezeji Local Kitchen &amp; Grills</h1>
+  <p>Eat local, live healthy</p>
+</header>
+<div class="bar">
+  <input id="q" type="search" placeholder="Search the menu" aria-label="Search the menu" autocomplete="off">
+  <nav id="tabs" aria-label="Menu sections"></nav>
+</div>
+<main id="menu"><noscript>Please turn on JavaScript to see the menu.</noscript></main>
+<p class="empty" id="empty">Nothing matches your search.</p>
+<div class="pay">
+  <h3>Pay by transfer</h3>
+  <div class="bank">Moniepoint</div>
+  <div class="acct" id="acct">5923000307</div>
+  <div class="name">Val Link Technology Native Food</div>
+  <div class="trust">Ezeji's official account. This name will show when you transfer.</div>
+  <button type="button" class="copy" data-label="Copy account number">Copy account number</button>
+</div>
+<footer>Prices are in naira and may change. Please confirm with the staff.</footer>
+<script>
+/* Edit the menu here. Format: ["Item name", price, "tag (optional)", "short description (optional)"]
+   Use null for price to show "Ask". Only add a tag like "Most ordered" if it is true. */
+var MENU=[
+ {t:"Yam, Ugba & Abacha",i:[["Roasted yam and ugba",5400],["Full yam, ugba and fish",15000],["Abacha & fish",5400],["Achicha & fish/beef",5400],["Ugba and kpomo",4000],["Ugba and fish",4000],["Ukwa and mangala fish",6000]]},
+ {t:"Nkwobi & Pepper Pots",i:[["Cow leg nkwobi",5000,"Most ordered","Soft cow leg in rich palm oil sauce"],["Cow head nkwobi",3500],["Goat meat pepper soup",3500],["Peppered beef",3500],["Pork meat",1000],["Snail",5000],["Kpomo",1500]]},
+ {t:"Fish & Grills",i:[["Full fish",3000],["Grilled chicken",4500],["Grilled catfish",4500,"","Charcoal-grilled, peppery, served hot"],["Old layer chicken",2000]]},
+ {t:"Rice",i:[["Eze Ji jollof rice & fish/beef",4900,"Most ordered","Smoky party-style jollof"],["Tomato stew, white rice & fish/beef",4900],["White rice & ofe akwu, fish/beef",4900]]},
+ {t:"Soups",i:[["Egusi soup",4900],["Onugbo soup",4900],["Oha soup",4900]]},
+ {t:"Side Dishes",i:[["Shawarma",4000],["Barbecue",20000],["Big size barbecue",25000],["Moi moi",800]]},
+ {t:"Drinks",i:[["Palm wine, small cup",2000],["Palm wine, small jug",6000],["Palm wine, big jug",8000],["Beers",null]]}
+];
+var menu=document.getElementById('menu'),tabs=document.getElementById('tabs'),q=document.getElementById('q'),empty=document.getElementById('empty');
+function fmt(p){return p==null?'<span class="p ask">Ask</span>':'<span class="p">\u20A6'+p.toLocaleString('en-US')+'</span>'}
+MENU.forEach(function(c,k){
+  var id='s'+k,s=document.createElement('section');s.id=id;
+  s.innerHTML='<h2>'+c.t.replace(/&/g,'&amp;')+'</h2><ul>'+c.i.map(function(x){
+    return '<li data-n="'+x[0].toLowerCase()+'"><span class="n">'+x[0].replace(/&/g,'&amp;')+(x[2]?'<em class="tag">'+x[2]+'</em>':'')+(x[3]?'<small class="ds">'+x[3]+'</small>':'')+'</span><span class="d"></span>'+fmt(x[1])+'</li>'}).join('')+'</ul>';
+  menu.appendChild(s);
+  var a=document.createElement('a');a.href='#'+id;a.textContent=c.t.split(' &')[0];tabs.appendChild(a);
+});
+q.addEventListener('input',function(){
+  var v=q.value.trim().toLowerCase(),any=false;
+  menu.querySelectorAll('section').forEach(function(s){
+    var n=0;s.querySelectorAll('li').forEach(function(li){var m=!v||li.dataset.n.indexOf(v)>-1;li.style.display=m?'':'none';if(m)n++});
+    s.style.display=n?'':'none';if(n)any=true;
+  });
+  empty.style.display=any?'none':'block';
+});
+document.querySelectorAll('.copy').forEach(function(b){
+  b.addEventListener('click',function(){
+    var n='5923000307';
+    function done(){b.textContent='Copied!';setTimeout(function(){b.textContent=b.dataset.label},1500)}
+    if(navigator.clipboard){navigator.clipboard.writeText(n).then(done)}
+    else{var t=document.createElement('textarea');t.value=n;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();done()}
+  });
+});
+</script>
+</body>
+</html>
