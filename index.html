@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Menu · Ezeji Local Kitchen &amp; Grills</title>
-<meta name="description" content="Menu and prices for Ezeji Local Kitchen &amp; Grills: yam and ugba, abacha, nkwobi, grills, rice, soups, shawarma, barbecue and palm wine.">
+<meta name="description" content="Menu and prices for Ezeji Local Kitchen &amp; Grills: yam and ugba, abacha, nkwobi, grills, rice, soups, shawarma, barbecue, beers, wines and palm wine.">
 <meta name="theme-color" content="#120c0a">
 <link rel="icon" href="logo.jpeg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -104,13 +104,16 @@ header,main,.empty,.pay,footer{position:relative;z-index:1}
 /* Edit the menu here. Format: ["Item name", price, "tag (optional)", "short description (optional)"]
    Use null for price to show "Ask". Only add a tag like "Most ordered" if it is true. */
 var MENU=[
- {t:"Yam, Ugba & Abacha",i:[["Roasted yam and ugba",5400],["Full yam, ugba and fish",15000],["Abacha & fish",5400],["Achicha & fish/beef",5400],["Ugba and kpomo",4000],["Ugba and fish",4000],["Ukwa and mangala fish",6000]]},
- {t:"Nkwobi & Pepper Pots",i:[["Cow leg nkwobi",5000,"Most ordered","Soft cow leg in rich palm oil sauce"],["Cow head nkwobi",3500],["Goat meat pepper soup",3500],["Peppered beef",3500],["Pork meat",1000],["Snail",5000],["Kpomo",1500]]},
+ {t:"Yam, Ugba & Abacha",i:[["Roasted yam and ugba",5400,"Most ordered"],["Full yam, ugba and fish",15000],["Abacha & fish",5400,"Most ordered"],["Achicha & fish/beef",5400,"Most ordered"],["Ugba and kpomo",4000],["Ugba and fish",4000],["Ukwa and mangala fish",6000]]},
+ {t:"Nkwobi & Pepper Pots",i:[["Cow leg nkwobi",5000,"","Soft cow leg in rich palm oil sauce"],["Cow head nkwobi",3500],["Goat meat pepper soup",3500],["Peppered beef",3500],["Pork meat",1000],["Snail",5000],["Kpomo",1500]]},
  {t:"Fish & Grills",i:[["Full fish",3000],["Grilled chicken",4500],["Grilled catfish",4500,"","Charcoal-grilled, peppery, served hot"],["Old layer chicken",2000]]},
- {t:"Rice",i:[["Eze Ji jollof rice & fish/beef",4900,"Most ordered","Smoky party-style jollof"],["Tomato stew, white rice & fish/beef",4900],["White rice & ofe akwu, fish/beef",4900]]},
+ {t:"Rice",i:[["Eze Ji jollof rice & fish/beef",4900,"","Smoky party-style jollof"],["Tomato stew, white rice & fish/beef",4900],["White rice & ofe akwu, fish/beef",4900]]},
  {t:"Soups",i:[["Egusi soup",4900],["Onugbo soup",4900],["Oha soup",4900]]},
  {t:"Side Dishes",i:[["Shawarma",4000],["Barbecue",20000],["Big size barbecue",25000],["Moi moi",800]]},
- {t:"Drinks",i:[["Palm wine, small cup",2000],["Palm wine, small jug",6000],["Palm wine, big jug",8000],["Beers",null]]}
+ {t:"Palm Wine",i:[["Palm wine, small cup",2000],["Palm wine, small jug",6000],["Palm wine, big jug",8000]]},
+ {t:"Beers & Stout",i:[["Life",1200],["Hero",1200],["33",1300],["Gulder",1400],["Big Heineken",1500],["Small Heineken",1200],["Star",1400],["Legend",1400],["Tiger",1200],["Trophy beer",1200],["Trophy stout",1400],["Castle Lite",1200],["Budweiser",1400],["Big stout",1900],["Small stout",1400],["Smirnoff Ice",1400],["Origin Beer",1400],["Origin bitters",1500],["Flying Fish",1200],["Desperado",1300],["Star Radler",1100],["Double Black",1400],["Black Bullet",2000],["Small Guinness smooth",1000],["Medium Guinness smooth",1400]]},
+ {t:"Soft & Malt",i:[["Fayrouz",1000],["Amstel Malt",1000],["Yoghurt",1500]]},
+ {t:"Wines & Spirits",i:[["Four Cousin",10000],["Sky Vodka",10000],["Smirnoff Vodka",8000],["Imperio Blue",10000],["Stumbrass Vodka",15000],["Campari",9000],["Agorwine",12000],["Chamdor",10000]]}
 ];
 var menu=document.getElementById('menu'),tabs=document.getElementById('tabs'),q=document.getElementById('q'),empty=document.getElementById('empty');
 function fmt(p){return p==null?'<span class="p ask">Ask</span>':'<span class="p">\u20A6'+p.toLocaleString('en-US')+'</span>'}
